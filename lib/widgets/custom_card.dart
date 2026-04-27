@@ -30,7 +30,7 @@ class CustomCard extends StatelessWidget {
             ? [] // Jika gelap, tidak perlu shadow tegas seperti gambar referensi
             : [
                 BoxShadow(
-                  color: Colors.black.withOpacity(0.04),
+                  color: const Color(0x0A000000), // Setara dengan Colors.black.withOpacity(0.04)
                   blurRadius: 20,
                   offset: const Offset(0, 10),
                 ),
