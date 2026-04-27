@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import '../theme/app_theme.dart';
 import '../widgets/custom_card.dart';
+import 'chat_screen.dart';
+import 'map_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -114,10 +116,10 @@ class HomeScreen extends StatelessWidget {
                 mainAxisSpacing: 16,
                 crossAxisSpacing: 16,
                 children: [
-                  _buildMenuCard(Icons.coffee, 'Ngopi', 'Jalan-jalan'),
-                  _buildMenuCard(Icons.message_rounded, 'Obrolan', 'PAP & Keluhan'),
-                  _buildMenuCard(Icons.receipt_long, 'Tagihan', 'Riwayat'),
-                  _buildMenuCard(Icons.people_alt, 'Penghuni', 'Daftar Warga'),
+                  _buildMenuCard(context, Icons.coffee, 'Ngopi', 'Jalan-jalan', () => Navigator.push(context, MaterialPageRoute(builder: (_) => const MapScreen()))),
+                  _buildMenuCard(context, Icons.message_rounded, 'Obrolan', 'PAP & Keluhan', () => Navigator.push(context, MaterialPageRoute(builder: (_) => const ChatScreen()))),
+                  _buildMenuCard(context, Icons.receipt_long, 'Tagihan', 'Riwayat', () {}),
+                  _buildMenuCard(context, Icons.people_alt, 'Penghuni', 'Daftar Warga', () {}),
                 ],
               ),
             ],
@@ -127,19 +129,22 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildMenuCard(IconData icon, String title, String subtitle) {
-    return CustomCard(
-      padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Icon(icon, size: 32, color: AppTheme.black),
-          const Spacer(),
-          Text(title, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16, color: AppTheme.black)),
-          const SizedBox(height: 4),
-          Text(subtitle, style: const TextStyle(fontSize: 12, color: AppTheme.accentGrey)),
-        ],
+  Widget _buildMenuCard(BuildContext context, IconData icon, String title, String subtitle, VoidCallback onTap) {
+    return GestureDetector(
+      onTap: onTap,
+      child: CustomCard(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(icon, size: 32, color: AppTheme.black),
+            const Spacer(),
+            Text(title, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 16, color: AppTheme.black)),
+            const SizedBox(height: 4),
+            Text(subtitle, style: const TextStyle(fontSize: 12, color: AppTheme.accentGrey)),
+          ],
+        ),
       ),
     );
   }
