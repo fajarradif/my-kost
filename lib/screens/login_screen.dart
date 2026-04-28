@@ -40,7 +40,7 @@ class LoginScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 12),
                 const Text(
-                  'Masuk untuk mengakses layanan Kos Mastur dan mengelola tagihanmu.',
+                  'Masuk untuk mengakses layanan My Kost dan mengelola tagihanmu.',
                   style: TextStyle(
                     fontSize: 16,
                     color: Colors.black54,

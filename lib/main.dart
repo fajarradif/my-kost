@@ -13,7 +13,7 @@ class KosMasturApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Kos Mastur Mobile',
+      title: 'My Kost Mobile',
       theme: AppTheme.lightTheme,
       home: const LoginScreen(),
     );

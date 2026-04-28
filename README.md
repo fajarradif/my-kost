@@ -1,10 +1,10 @@
-# Blueprint: Kos Mastur Mobile App 📱
+# Blueprint: My Kost Mobile App 📱
 
 ## Tentang Aplikasi
 Aplikasi manajemen kos modern untuk penyewa kos. Dibuat dengan antarmuka elegan, eksklusif, dan minimalis (monokromatik) seperti referensi UI untuk memenuhi tugas pengembangan Mobile Programming (Flutter).
 
 ## Tema & Nama Aplikasi
-**Nama:** Kos Mastur App  
+**Nama:** My Kost App  
 **Tema:** Eksklusif, Monokromatik (Dark/Light High Contrast), Clean Dashboard.
 
 ## Fitur Utama (Berdasarkan Web Versi React):

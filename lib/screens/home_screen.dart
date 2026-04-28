@@ -56,7 +56,7 @@ class HomeScreen extends StatelessWidget {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: const [
-                        Text('KOS MASTUR', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
+                        Text('MY KOST', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)),
                         Text('Sisa Tunggakan', style: TextStyle(color: Colors.white70, fontSize: 12)),
                       ],
                     ),
